@@ -44,6 +44,13 @@ You can also install the headers package from the command line (e.g. for a build
 sudo installer -pkg /Library/Developer/CommandLineTools/Packages/macOS_SDK_headers_for_macOS_10.14.pkg -target /
 ```
 
+To fix:
+
+```
+brew install libiconv
+gem install nokogiri -v 1.9.1 -- --with-iconv-dir=/usr/local/Cellar/libiconv/1.14
+```
+
 ## Database Recovery
 
 To backup:
