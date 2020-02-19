@@ -4,6 +4,8 @@ Welcome to the thingspeak wiki!
 
 ## Gem install
 
+Issues running rails app on macOS after catalina upgrade...
+
 Make sure to first do `rvm use`.
 
 Then `bundle install`, but I had a failure here.
