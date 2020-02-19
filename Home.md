@@ -201,6 +201,8 @@ Even though database.yml.local is using /tmp/mysql.sock
 
 Need to update database.yml file.
 
+SUCCESS!@@@@@@@@@@@@@@@@@@@@
+
 ## Database Recovery
 
 To backup:
