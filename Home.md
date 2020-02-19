@@ -10,7 +10,9 @@ Issues running rails app on macOS after catalina upgrade...
 
 Make sure to first do `rvm use`.
 
-Then `bundle install`, but I had a failure here.
+Then `bundle install`
+
+### libv8 error
 
 Had to first do:
 
@@ -20,14 +22,14 @@ brew install v8-315
 gem install libv8 -v '3.16.14.7' -- --with-system-v8
 ```
 
-Then I had another error:
+### nokogiri error
 
 ```
 An error occurred while installing nokogiri (1.6.3.1), and Bundler cannot continue.
 Make sure that `gem install nokogiri -v '1.6.3.1' --source 'http://rubygems.org/'` succeeds before bundling.
 ```
 
-New error:
+### libiconv error
 
 ```
 libiconv is missing.  please visit http://nokogiri.org/tutorials/installing_nokogiri.html for help with installing dependencies.
@@ -52,7 +54,7 @@ gem install nokogiri -v 1.6.3.1 -- --with-iconv-dir=/usr/local/Cellar/libiconv/1
 bundle install
 ```
 
-New error:
+### therubytracer error
 
 ```
 An error occurred while installing therubyracer (0.12.1), and Bundler cannot continue.
@@ -65,6 +67,61 @@ To fix:
 gem install therubyracer -- --with-v8-dir=/usr/local/opt/v8-315
 bundle install
 ```
+
+### tzinfo-data error
+
+```
+bundle update tzinfo-data
+
+Bundler could not find compatible versions for gem "tzinfo":
+  In snapshot (Gemfile.lock):
+    tzinfo (= 0.3.41)
+
+  In Gemfile:
+    rspec-rails (~> 2.14.1) was resolved to 2.14.2, which depends on
+      activesupport (>= 3.0) was resolved to 4.0.5, which depends on
+        tzinfo (~> 0.3.37)
+
+    tzinfo-data was resolved to 1.2019.3, which depends on
+      tzinfo (>= 1.0.0)
+
+Running `bundle update` will rebuild your snapshot from scratch, using only
+the gems in your Gemfile, which may resolve the conflict.
+```
+
+Tried editing Gemfile to set tzinfo to 0.3.41 which was installed..still error.
+
+Then tried installing `gem install tzinfo-data`
+
+```
+Fetching: concurrent-ruby-1.1.6.gem (100%)
+Successfully installed concurrent-ruby-1.1.6
+Fetching: tzinfo-2.0.1.gem (100%)
+Successfully installed tzinfo-2.0.1
+Fetching: tzinfo-data-1.2019.3.gem (100%)
+Successfully installed tzinfo-data-1.2019.3
+Parsing documentation for concurrent-ruby-1.1.6
+Installing ri documentation for concurrent-ruby-1.1.6
+Parsing documentation for tzinfo-2.0.1
+Installing ri documentation for tzinfo-2.0.1
+Parsing documentation for tzinfo-data-1.2019.3
+Installing ri documentation for tzinfo-data-1.2019.3
+Done installing documentation for concurrent-ruby, tzinfo, tzinfo-data after 12 seconds
+3 gems installed
+```
+
+Still have error:
+
+```
+Fetching tzinfo-data 1.2013.8
+Downloading tzinfo-data-1.2013.8 revealed dependencies not in the API or the lockfile (tzinfo (>= 1.0.0)).
+Either installing with `--full-index` or running `bundle update tzinfo-data` should fix the problem.
+```
+
+https://github.com/tzinfo/tzinfo-data/issues/15#issuecomment-385775654
+
+
+
 
 ## Database Recovery
 
