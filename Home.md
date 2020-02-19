@@ -120,6 +120,8 @@ Either installing with `--full-index` or running `bundle update tzinfo-data` sho
 
 https://github.com/tzinfo/tzinfo-data/issues/15#issuecomment-385775654
 
+The short answer is that you don't need tzinfo-data in your Gemfile.
+
 
 
 
