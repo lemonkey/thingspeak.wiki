@@ -189,6 +189,10 @@ Edited Gemfile to set mysql2 to 0.3.17 then did bundle install and now `rails co
 
 ### mysql lock file
 
+./start_production.sh
+
+http://localhost:8080
+
 ```
 Mysql2::Error (Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2)):
 ```
