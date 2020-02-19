@@ -63,6 +63,7 @@ To fix:
 
 ```
 gem install therubyracer -- --with-v8-dir=/usr/local/opt/v8-315
+bundle install
 ```
 
 ## Database Recovery
