@@ -210,3 +210,8 @@ mysqldump --all-databases --single-transaction --quick --lock-tables=false > ful
 
 To restore:
 mysql -u root -p < backup_file.sql
+
+## TODO
+
+Need to figure out best way to cull feeds in certain cases where we don't care about older values.
+
