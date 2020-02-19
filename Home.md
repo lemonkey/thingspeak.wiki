@@ -118,10 +118,15 @@ Downloading tzinfo-data-1.2013.8 revealed dependencies not in the API or the loc
 Either installing with `--full-index` or running `bundle update tzinfo-data` should fix the problem.
 ```
 
+To fix:
+
+```
 https://github.com/tzinfo/tzinfo-data/issues/15#issuecomment-385775654
 
 The short answer is that you don't need tzinfo-data in your Gemfile.
+```
 
+Now bundle install is successful.
 
 
 
