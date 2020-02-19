@@ -128,7 +128,24 @@ The short answer is that you don't need tzinfo-data in your Gemfile.
 
 Now bundle install is successful.
 
+### Running production fails
 
+```
+/Users/psicom/.rvm/gems/ruby-2.1.0@thingspeak/gems/mysql2-0.3.16/lib/mysql2/client.rb:12:in `<class:Client>': uninitialized constant Mysql2::Client::SECURE_CONNECTION (NameError)
+```
+
+Tried editing database.yml.local to use macos path for socket but didn't help.
+
+```
+  socket: /var/lib/mysql/mysql.sock
+  #socket: /var/run/mysqld/mysqld.sock
+```
+
+Has to do with version of ruby gems...
+
+https://github.com/brianmario/mysql2/issues/603
+
+Not sure this will work without screwing up rest of system.. How did this work previously locally before moving to AWS????
 
 ## Database Recovery
 
