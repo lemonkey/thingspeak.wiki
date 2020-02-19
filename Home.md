@@ -29,10 +29,6 @@ New error:
 
 ```
 libiconv is missing.  please visit http://nokogiri.org/tutorials/installing_nokogiri.html for help with installing dependencies.
-```
-
-```
-libiconv is missing.  please visit http://nokogiri.org/tutorials/installing_nokogiri.html for help with installing dependencies.
 -----
 *** extconf.rb failed ***
 Could not create Makefile due to some reason, probably lack of necessary libraries and/or headers.
