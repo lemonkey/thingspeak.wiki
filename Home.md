@@ -59,6 +59,12 @@ An error occurred while installing therubyracer (0.12.1), and Bundler cannot con
 Make sure that `gem install therubyracer -v '0.12.1' --source 'http://rubygems.org/'` succeeds before bundling.
 ```
 
+To fix:
+
+```
+gem install therubyracer -- --with-v8-dir=/usr/local/opt/v8-315
+```
+
 ## Database Recovery
 
 To backup:
