@@ -187,6 +187,14 @@ Edited Gemfile to set mysql2 to 0.3.17 then did bundle install and now `rails co
  
 ```
 
+### mysql lock file
+
+```
+Mysql2::Error (Can't connect to local MySQL server through socket '/var/lib/mysql/mysql.sock' (2)):
+```
+
+Even though database.yml.local is using /tmp/mysql.sock
+
 ## Database Recovery
 
 To backup:
