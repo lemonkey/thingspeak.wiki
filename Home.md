@@ -147,6 +147,39 @@ https://github.com/brianmario/mysql2/issues/603
 
 Not sure this will work without screwing up rest of system.. How did this work previously locally before moving to AWS????
 
+```
+[psicom@DARTHOMIR rails_thingspeak (production u= origin/production)]$ gem install mysql -- --with-mysql-dir=/usr/local/mysql
+Fetching: mysql-2.9.1.gem (100%)
+Building native extensions with: '--with-mysql-dir=/usr/local/mysql'
+This could take a while...
+Successfully installed mysql-2.9.1
+Parsing documentation for mysql-2.9.1
+Installing ri documentation for mysql-2.9.1
+Done installing documentation for mysql after 0 seconds
+1 gem installed
+[psicom@DARTHOMIR rails_thingspeak (production u= origin/production)]$ rails server
+/Users/psicom/.rvm/gems/ruby-2.1.0@thingspeak/gems/mysql2-0.3.16/lib/mysql2/client.rb:12:in `<class:Client>': uninitialized constant Mysql2::Client::SECURE_CONNECTION (NameError)
+        from /Users/psicom/.rvm/gems/ruby-2.1.0@thingspeak/gems/mysql2-0.3.16/lib/mysql2/client.rb:2:in `<module:Mysql2>'
+        from /Users/psicom/.rvm/gems/ruby-2.1.0@thingspeak/gems/mysql2-0.3.16/lib/mysql2/client.rb:1:in `<top (required)>'
+        from /Users/psicom/.rvm/gems/ruby-2.1.0@thingspeak/gems/mysql2-0.3.16/lib/mysql2.rb:10:in `require'
+        from /Users/psicom/.rvm/gems/ruby-2.1.0@thingspeak/gems/mysql2-0.3.16/lib/mysql2.rb:10:in `<top (required)>'
+        from /Users/psicom/.rvm/rubies/ruby-2.1.0/lib/ruby/site_ruby/2.1.0/bundler/runtime.rb:81:in `require'
+        from /Users/psicom/.rvm/rubies/ruby-2.1.0/lib/ruby/site_ruby/2.1.0/bundler/runtime.rb:81:in `block (2 levels) in require'
+        from /Users/psicom/.rvm/rubies/ruby-2.1.0/lib/ruby/site_ruby/2.1.0/bundler/runtime.rb:76:in `each'
+        from /Users/psicom/.rvm/rubies/ruby-2.1.0/lib/ruby/site_ruby/2.1.0/bundler/runtime.rb:76:in `block in require'
+        from /Users/psicom/.rvm/rubies/ruby-2.1.0/lib/ruby/site_ruby/2.1.0/bundler/runtime.rb:65:in `each'
+        from /Users/psicom/.rvm/rubies/ruby-2.1.0/lib/ruby/site_ruby/2.1.0/bundler/runtime.rb:65:in `require'
+        from /Users/psicom/.rvm/rubies/ruby-2.1.0/lib/ruby/site_ruby/2.1.0/bundler.rb:114:in `require'
+        from /Users/psicom/Source/_rails/thingspeak/config/application.rb:5:in `<top (required)>'
+        from /Users/psicom/.rvm/gems/ruby-2.1.0@thingspeak/gems/railties-4.0.5/lib/rails/commands.rb:74:in `require'
+        from /Users/psicom/.rvm/gems/ruby-2.1.0@thingspeak/gems/railties-4.0.5/lib/rails/commands.rb:74:in `block in <top (required)>'
+        from /Users/psicom/.rvm/gems/ruby-2.1.0@thingspeak/gems/railties-4.0.5/lib/rails/commands.rb:71:in `tap'
+        from /Users/psicom/.rvm/gems/ruby-2.1.0@thingspeak/gems/railties-4.0.5/lib/rails/commands.rb:71:in `<top (required)>'
+        from bin/rails:4:in `require'
+        from bin/rails:4:in `<main>'
+```
+
+
 ## Database Recovery
 
 To backup:
