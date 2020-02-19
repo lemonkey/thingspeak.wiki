@@ -179,6 +179,13 @@ Done installing documentation for mysql after 0 seconds
         from bin/rails:4:in `<main>'
 ```
 
+Edited Gemfile to set mysql2 to 0.3.17 then did bundle install and now `rails console` works.
+
+```
+@tomfuertes mysql2 gem 0.3.17 and 0.2.24 and above support MySQL 5.7. Directing people to downgrade to MySQL 5.6 is not necessary.
+ 👍 12
+ 
+```
 
 ## Database Recovery
 
