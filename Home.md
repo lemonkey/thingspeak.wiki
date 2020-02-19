@@ -2,7 +2,9 @@ Welcome to the thingspeak wiki!
 
 # 20200218
 
-## Gem install
+## Running the site locally
+
+### Gem install
 
 Issues running rails app on macOS after catalina upgrade...
 
@@ -48,6 +50,13 @@ To fix:
 brew install libiconv # installs v1.16 not 1.14
 gem install nokogiri -v 1.6.3.1 -- --with-iconv-dir=/usr/local/Cellar/libiconv/1.16
 bundle install
+```
+
+New error:
+
+```
+An error occurred while installing therubyracer (0.12.1), and Bundler cannot continue.
+Make sure that `gem install therubyracer -v '0.12.1' --source 'http://rubygems.org/'` succeeds before bundling.
 ```
 
 ## Database Recovery
