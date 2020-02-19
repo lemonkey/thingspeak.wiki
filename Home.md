@@ -199,6 +199,8 @@ Mysql2::Error (Can't connect to local MySQL server through socket '/var/lib/mysq
 
 Even though database.yml.local is using /tmp/mysql.sock
 
+Need to update database.yml file.
+
 ## Database Recovery
 
 To backup:
